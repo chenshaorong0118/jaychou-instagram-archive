@@ -367,6 +367,74 @@
       "text": null,
       "thumbnail_commit": "359f1cd77d6788d50a06538a8ab2cf9bfb12b78e"
     },
+    "4042602672284734044": {
+      "caption": "點解覺得呢張相咁啱配一首廣東歌嘅？",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 892789,
+              "filename": "01-image.jpg",
+              "height": 3072,
+              "mime_type": "image/jpeg",
+              "sha256": "41a12b2840b9b3f8767923a40171e1d2d2046eed1a494da2261c910276fceb88",
+              "type": "image",
+              "width": 4096
+            },
+            {
+              "bytes": 40994,
+              "filename": "01-thumbnail.webp",
+              "height": 480,
+              "mime_type": "image/webp",
+              "sha256": "a926ac2574a22676efcdf4192c202369e174516760ada3fa78c74b93fe1128c5",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 152216,
+              "filename": "02-image.jpg",
+              "height": 1200,
+              "mime_type": "image/jpeg",
+              "sha256": "b59805c308787df629fd7d2e4a3b68503827ac9c02a3cd0714e73cee14c195a5",
+              "type": "image",
+              "width": 1600
+            },
+            {
+              "bytes": 36784,
+              "filename": "02-thumbnail.webp",
+              "height": 480,
+              "mime_type": "image/webp",
+              "sha256": "5217fee5c6ad0aeb3ce1818e8f45e0201d1d6837836f851568559efe200951e5",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "981048e22cc03eeb74ce4de6afd69f1ad622b249",
+      "music": null,
+      "path": "posts/2026/12/01/20261201T223654+0800_4042602672284734044",
+      "pk": "4042602672284734044",
+      "published_at_taipei": "2026-12-01T22:36:54+08:00",
+      "published_at_utc": "2026-12-01T14:36:54Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "981048e22cc03eeb74ce4de6afd69f1ad622b249"
+    },
     "4042634305167394484": {
       "caption": null,
       "has_audio": false,
@@ -630,6 +698,98 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "78ad80e2e85b951e4c2aced4a3be01a6f2b083be"
+    },
+    "4043257720757002629": {
+      "caption": "把自己當年輕人來練 這股衝勁從球場上即將帶到舞台上☀️ Still training with the mindset of a young athlete. Tomorrow, I'll bring that same drive and energy from the tennis court to the concert stage!",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 895810,
+              "filename": "01-image.jpg",
+              "height": 3534,
+              "mime_type": "image/jpeg",
+              "sha256": "22d47cacbe0706e6e94c74e13b678d081ae7ef3bc3f811b2387cbf8150628657",
+              "type": "image",
+              "width": 2651
+            },
+            {
+              "bytes": 26400,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "727d10aa8c45b1058c71eb8fedd6554eb7941afa83a200d7713575513b87861b",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 444445,
+              "filename": "02-image.jpg",
+              "height": 4032,
+              "mime_type": "image/jpeg",
+              "sha256": "f10508d0ac34ef2de408c6238e2fff2a6877255d0b1784c25be1eb40ef03f44f",
+              "type": "image",
+              "width": 3024
+            },
+            {
+              "bytes": 17110,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "77e4a4a1683a7e3d61a91f2d9b9df5ee015a18df2beeafef71e7cf646da4c7c5",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 707715,
+              "filename": "03-image.jpg",
+              "height": 4032,
+              "mime_type": "image/jpeg",
+              "sha256": "35df5428136b240e2c5f5b56d0bf4e330e418aaf227a95adef933f67f6a76f6d",
+              "type": "image",
+              "width": 3024
+            },
+            {
+              "bytes": 26898,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "187bbb78217bc0d196be56568508b00ac37dfadbd6ae168e1c36dd05c9058a3b",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 3,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "981048e22cc03eeb74ce4de6afd69f1ad622b249",
+      "music": null,
+      "path": "posts/2026/12/02/20261202T201822+0800_4043257720757002629",
+      "pk": "4043257720757002629",
+      "published_at_taipei": "2026-12-02T20:18:22+08:00",
+      "published_at_utc": "2026-12-02T12:18:22Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "981048e22cc03eeb74ce4de6afd69f1ad622b249"
     }
   },
   "schema_version": 2,
