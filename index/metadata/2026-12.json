@@ -790,6 +790,50 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "981048e22cc03eeb74ce4de6afd69f1ad622b249"
+    },
+    "4043704874268750342": {
+      "caption": null,
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "story",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 249240,
+              "filename": "01-image.jpg",
+              "height": 2346,
+              "mime_type": "image/jpeg",
+              "sha256": "1bb3228954bf108be1fc13d2cefc2e3aee47b36742917dfc6248201dfe5e47db",
+              "type": "image",
+              "width": 1320
+            },
+            {
+              "bytes": 24830,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "419079cce9a71afedc7ef920410e16f0e4eb4650731ef7ae42c4f8a98872d2b3",
+              "type": "thumbnail",
+              "width": 360
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "1e2543ec0dbc1a3ee95c015e5f7a9a823992d4d3",
+      "music": null,
+      "path": "stories/2026/12/03/20261203T110646+0800_4043704874268750342",
+      "pk": "4043704874268750342",
+      "published_at_taipei": "2026-12-03T11:06:46+08:00",
+      "published_at_utc": "2026-12-03T03:06:46Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "1e2543ec0dbc1a3ee95c015e5f7a9a823992d4d3"
     }
   },
   "schema_version": 2,
