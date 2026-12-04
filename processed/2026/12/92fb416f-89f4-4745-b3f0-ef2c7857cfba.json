@@ -1,0 +1,13 @@
+{
+  "batch_id": "92fb416f-89f4-4745-b3f0-ef2c7857cfba",
+  "batch_sha256": "d36770e561016def44d589313ccbca25499fcd0d9ebf966bcae564affc5b6f62",
+  "item_pks": [
+    "4043994448421245823",
+    "4044055055375936366",
+    "4044055182631189926"
+  ],
+  "media_commit": "db11430c447574772c4e9fbeb8c01dd959e47de7",
+  "processed_at_utc": "2026-12-04T00:32:55Z",
+  "schema_version": 1,
+  "status": "processed"
+}
