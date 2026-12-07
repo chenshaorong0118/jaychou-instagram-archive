@@ -1434,6 +1434,146 @@
       "text": null,
       "thumbnail_commit": "ef916cec63ed83dc76b62ecd8b3beddbad2524b1"
     },
+    "4045961720707142986": {
+      "caption": "Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. \n#太陽之子",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 892359,
+              "filename": "01-image.jpg",
+              "height": 2637,
+              "mime_type": "image/jpeg",
+              "sha256": "55cc0e48971f3a3576cf703294b9480156d07dac71fd0c099f32eeb0b468879d",
+              "type": "image",
+              "width": 2637
+            },
+            {
+              "bytes": 74440,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "809617f36699d9b91de9c6062fd993d5ad2b6452a6eae3fb9298870fc61e358e",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 848611,
+              "filename": "02-image.jpg",
+              "height": 3392,
+              "mime_type": "image/jpeg",
+              "sha256": "1b7a3a19dfe04bb579d56a329f875f35bc0abbda47b022d29c1080f39f28a4bf",
+              "type": "image",
+              "width": 3392
+            },
+            {
+              "bytes": 29054,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "beb994a01f75098d3e2fbfe7be47efe36ec39f493a4029f5b1780c1821e61202",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 575384,
+              "filename": "03-image.jpg",
+              "height": 3313,
+              "mime_type": "image/jpeg",
+              "sha256": "ff81c1e4b8107c5245672bbc7795026ffb33427ec199e2ccfed22f40d5946793",
+              "type": "image",
+              "width": 3313
+            },
+            {
+              "bytes": 25846,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "06bcd57c8b79b63f8f7d4256bbe8490eee58f9ba6fe72e84c6aa7638d27ef85f",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 3,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1179996,
+              "filename": "04-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "385cf95c5a920dbcfd10e63d9c14c929542019f9edf9cc59d45d95bfedcd755a",
+              "type": "image",
+              "width": 4096
+            },
+            {
+              "bytes": 40000,
+              "filename": "04-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "de47482864b3c329e14f14167d6c09d14413d9a3391d293d5128022480e9e2c2",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 4,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1873086,
+              "filename": "05-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "6cdd79291b275d18e54e8b357c2ea3a048841e488bb048c7aadc2d694b16580e",
+              "type": "image",
+              "width": 4096
+            },
+            {
+              "bytes": 77186,
+              "filename": "05-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "9396836a63cd5943a6859a13291e25c8a6233b1591832e2f05569e682c88f957",
+              "type": "thumbnail",
+              "width": 640
+            }
+          ],
+          "index": 5,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "ac3543ba77f06cea9684a811733e71702783b024",
+      "music": null,
+      "path": "posts/2026/12/06/20261206T135044+0800_4045961720707142986",
+      "pk": "4045961720707142986",
+      "published_at_taipei": "2026-12-06T13:50:44+08:00",
+      "published_at_utc": "2026-12-06T05:50:44Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "ac3543ba77f06cea9684a811733e71702783b024"
+    },
     "4045969251810267512": {
       "caption": null,
       "has_audio": false,
@@ -1565,6 +1705,53 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "ef916cec63ed83dc76b62ecd8b3beddbad2524b1"
+    },
+    "4046316773300963192": {
+      "caption": "Day3 I think this is what happiness looks like.❤️ \n#廣州",
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 21310058,
+              "duration_ms": 25448,
+              "filename": "01-video.mp4",
+              "height": 1920,
+              "mime_type": "video/mp4",
+              "sha256": "c17d1d3abf899465ca4e58dcde93c0d37558b39a942d43d6727bb8840700fed8",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 1080
+            },
+            {
+              "bytes": 37640,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "b961c2b9203a90dc144a5e464ce829709b23360c4e000a9d53b038abf8c39efc",
+              "type": "thumbnail",
+              "width": 360
+            }
+          ],
+          "index": 1,
+          "kind": "video"
+        }
+      ],
+      "media_commit": "ac3543ba77f06cea9684a811733e71702783b024",
+      "music": null,
+      "path": "posts/2026/12/07/20261207T013720+0800_4046316773300963192",
+      "pk": "4046316773300963192",
+      "published_at_taipei": "2026-12-07T01:37:20+08:00",
+      "published_at_utc": "2026-12-06T17:37:20Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "ac3543ba77f06cea9684a811733e71702783b024"
     },
     "4046318970117999268": {
       "caption": null,
