@@ -2484,6 +2484,107 @@
       "text": null,
       "thumbnail_commit": "dd57157e5b0c8d5694515428b56485a3d47a014a"
     },
+    "4049520083613247842": {
+      "caption": "這次的對拉提升了球速 但提早引拍這件事 我還在習慣😝 We picked up the pace a bit this time, but I‘m still getting used to the earlier preparation.",
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 7168631,
+              "duration_ms": 12567,
+              "filename": "01-video.mp4",
+              "height": 1440,
+              "mime_type": "video/mp4",
+              "sha256": "79916f405e6169ca864d32af662a64b71d8f5c652902b02f462ddebb49b3bb35",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 1080
+            },
+            {
+              "bytes": 24986,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "85f0c1490536981b2c6cc0e11abb6313132147fb0dcc84b59aec9380d838896b",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "video"
+        },
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 5693604,
+              "duration_ms": 9733,
+              "filename": "02-video.mp4",
+              "height": 1440,
+              "mime_type": "video/mp4",
+              "sha256": "8d11496f34f7ba174cf359bdb2353b303102bdd38555aca9010cbfb944e2b791",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 1080
+            },
+            {
+              "bytes": 25810,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "38b58457a04e011a6d1862324e1272b36ea604eb317fd07cc8845fa697cf210c",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 2,
+          "kind": "video"
+        },
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 5270292,
+              "duration_ms": 9467,
+              "filename": "03-video.mp4",
+              "height": 1440,
+              "mime_type": "video/mp4",
+              "sha256": "60395831443ff579171baa13eae77680a1257d7288689ef671c05e6aa582cd55",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 1080
+            },
+            {
+              "bytes": 25330,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "0a18e08551f94f0c22e1560a05111cf7915ec38210adad0db978a2bd0ac3b8e7",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 3,
+          "kind": "video"
+        }
+      ],
+      "media_commit": "96715c168379471590e1207773864e7105b4390f",
+      "music": null,
+      "path": "posts/2026/12/11/20261211T114033+0800_4049520083613247842",
+      "pk": "4049520083613247842",
+      "published_at_taipei": "2026-12-11T11:40:33+08:00",
+      "published_at_utc": "2026-12-11T03:40:33Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "96715c168379471590e1207773864e7105b4390f"
+    },
     "4049523263402686589": {
       "caption": null,
       "has_audio": false,
@@ -2758,6 +2859,170 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "e28b1264b84aed8e38d63d73aa0979913d6647cd"
+    },
+    "4049862383296639681": {
+      "caption": "Converse x PHANTACI Chuck 70 X and Jack Purcell PDM.\n\nInspired by the colors and movement of bubble tea.\n\nFirst seen on @jaychou at world tour rehearsal.",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 1319518,
+              "filename": "01-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "10d744af68b5e3bf13857cc2d8c1c997e348598c499e1f7e38646eccb2105a4f",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 52216,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "fe5d73ecb2cb2ba0ccc69c4a0c4a430dd229c467763c8e21443eaec35e6ba5e5",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1524881,
+              "filename": "02-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "fcd8f0052634a0f9093ede5f8b9ec609ebf25fa8657bab1af110c54a0b17c8bc",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 49196,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "1d33bb81abbca59fe82a4926195be7772cfc5679b0fad72ae3c8d70c8d6d0c5d",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 2045348,
+              "filename": "03-image.jpg",
+              "height": 4095,
+              "mime_type": "image/jpeg",
+              "sha256": "a9e4014566cbe67a228a3c298a19516e3662e43e640d5a20247b24811e8c47ce",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 80332,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "6eba3e26dab8ccffa9a3b020d621d84ef22429b30a5ca261295f95fdfe02a4c5",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 3,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 348409,
+              "filename": "04-image.jpg",
+              "height": 1964,
+              "mime_type": "image/jpeg",
+              "sha256": "34ebc278c646491d16e3933bb156965a4cc71429e3aecb1bf3981ef12f8554b9",
+              "type": "image",
+              "width": 1473
+            },
+            {
+              "bytes": 45468,
+              "filename": "04-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "b7cef83f3363edefd32bf25b951c2d139e3077cc06fadbc441c55506c5cdac31",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 4,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1605599,
+              "filename": "05-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "eecfca1fa335f1e67ea4976956992a4136f65018407e09db2a1788d9365b4e0a",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 56366,
+              "filename": "05-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "cb37425cd9983e3e1115f5f569d6d74f611b87d11b0b4309f8fd4d5a6e3de3dd",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 5,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1696871,
+              "filename": "06-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "630f93fcf0c28fb7e7aabcfe58efcc86d54853449c3cfbf1d2be55bd350083fa",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 49356,
+              "filename": "06-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "88560b87bbb018243ef24113f37ee8ecc1ae2ece4c7698e9e75a643e521f8e3b",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 6,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "96715c168379471590e1207773864e7105b4390f",
+      "music": null,
+      "path": "posts/2026/12/11/20261211T230039+0800_4049862383296639681",
+      "pk": "4049862383296639681",
+      "published_at_taipei": "2026-12-11T23:00:39+08:00",
+      "published_at_utc": "2026-12-11T15:00:39Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "96715c168379471590e1207773864e7105b4390f"
     },
     "4049869352748388892": {
       "caption": null,
