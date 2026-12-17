@@ -3200,6 +3200,50 @@
       "text": null,
       "thumbnail_commit": "e28b1264b84aed8e38d63d73aa0979913d6647cd"
     },
+    "4051733419272339890": {
+      "caption": "My travel show, J-Style Trip Season 4, is now up on Jay Chou’s YouTube channel. Go check it out! \n#youtube #jstyletrip #worldtour #chromehearts",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 1292241,
+              "filename": "01-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "f13cca9efde3fae75ec20fcadd4e1be5f7fb6747517c0ae2c9e1d0f71f49e010",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 68582,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "87fff8620e06c7b235906238b30065a6eff147b4a20aa57fa549874f92ae0f58",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "41413d7f151138a26ced6168f221e815dbb80162",
+      "music": null,
+      "path": "posts/2026/12/14/20261214T141241+0800_4051733419272339890",
+      "pk": "4051733419272339890",
+      "published_at_taipei": "2026-12-14T14:12:41+08:00",
+      "published_at_utc": "2026-12-14T06:12:41Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "41413d7f151138a26ced6168f221e815dbb80162"
+    },
     "4052124911262443299": {
       "caption": null,
       "has_audio": true,
@@ -3434,6 +3478,149 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "bd94b0d7dc21de3706800d871fab22bc570a12d7"
+    },
+    "4052673151787843227": {
+      "caption": "The Australian Open has invited me to take on the One Point Slam again! Do you think I should accept the challenge, or should I just stay off the court and enjoy watching from the sidelines? 😂 Last time was honestly so embarrassing. 😅\n\nIf I can’t win on the court, at least my gear has to be a winner. 😝",
+      "has_audio": true,
+      "has_image": true,
+      "has_video": true,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 883287,
+              "filename": "01-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "a9a0730ab8a8a1725533577b38084163abc9f1635a4cbb94552a1ea70c391aa7",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 34356,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "da99bbc166e8c6cc7aa3fe26b5fdffae247ecce72b9aa50f46401b06bf378200",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 1681153,
+              "duration_ms": 8381,
+              "filename": "02-video.mp4",
+              "height": 960,
+              "mime_type": "video/mp4",
+              "sha256": "d1656dcbcbfd468d50f0a98aa7cdf0fa7e5a3ca921dddb142722d4209d85ade7",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 720
+            },
+            {
+              "bytes": 608,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "1a745d2b2fb6ff890ab465ce318feaa3d59a2a655c51dc4e786bc01bfbf2facd",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 2,
+          "kind": "video"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 858600,
+              "filename": "03-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "2977a630836f9822b87548dc40f29ba0265454c081cfa8dbc5e2a085510e2de7",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 39712,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "7b2bb6717b867e3c1e84a74169a99771495f47821cc7786ecbe76cc138067ebb",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 3,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1510239,
+              "filename": "04-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "a822f4942c6e577e8fa2d519fcddf0e58e351c99827edffc210cceede471a510",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 70748,
+              "filename": "04-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "9742a1ec1f1319b4dbddfa999bcbcd2d426a786942d6b55ccdeedfbd219bd363",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 4,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 540081,
+              "filename": "05-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "1d37b99e1653db3edb07629c1cd5b7e019c1d2b274f8074c61ef72035529a2d5",
+              "type": "image",
+              "width": 3072
+            },
+            {
+              "bytes": 22558,
+              "filename": "05-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "dfa98b2aea9808e5a199384acc9b7b82279fbd406ce43546082cac7e85209256",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 5,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "41413d7f151138a26ced6168f221e815dbb80162",
+      "music": null,
+      "path": "posts/2026/12/15/20261215T200508+0800_4052673151787843227",
+      "pk": "4052673151787843227",
+      "published_at_taipei": "2026-12-15T20:05:08+08:00",
+      "published_at_utc": "2026-12-15T12:05:08Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "41413d7f151138a26ced6168f221e815dbb80162"
     },
     "4053087896756959986": {
       "caption": null,
