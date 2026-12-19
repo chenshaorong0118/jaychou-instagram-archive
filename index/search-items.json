@@ -8243,6 +8243,30 @@
       "published_at_taipei": "2026-12-17T13:27:55+08:00",
       "search_text_simplified": "4053922802537896780",
       "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4055044409711899590",
+      "published_at_taipei": "2026-12-19T02:36:12+08:00",
+      "search_text_simplified": "4055044409711899590",
+      "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4055045481691925505",
+      "published_at_taipei": "2026-12-19T02:38:23+08:00",
+      "search_text_simplified": "4055045481691925505",
+      "year_month": "2026-12"
     }
   ],
   "schema_version": 1
