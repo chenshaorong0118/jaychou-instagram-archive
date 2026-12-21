@@ -8279,6 +8279,54 @@
       "published_at_taipei": "2026-12-20T17:34:02+08:00",
       "search_text_simplified": "4056221612885454469",
       "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4056476322808864898",
+      "published_at_taipei": "2026-12-21T01:56:23+08:00",
+      "search_text_simplified": "4056476322808864898",
+      "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4056477001665283135",
+      "published_at_taipei": "2026-12-21T02:02:42+08:00",
+      "search_text_simplified": "4056477001665283135",
+      "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4056805659289943751",
+      "published_at_taipei": "2026-12-21T12:55:40+08:00",
+      "search_text_simplified": "4056805659289943751",
+      "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4056806035418295029",
+      "published_at_taipei": "2026-12-21T12:56:23+08:00",
+      "search_text_simplified": "4056806035418295029",
+      "year_month": "2026-12"
     }
   ],
   "schema_version": 1
