@@ -4579,6 +4579,241 @@
       "text": null,
       "thumbnail_commit": "019d1aa37338e9195f0aa73f621b7b68aba6f04f"
     },
+    "4056820855333809567": {
+      "caption": "Last show of the year, and I knew you guys didn’t want to go home yet. So I ended up doing 16 songs for the final encore. Hahaha! Has any singer ever done 16 songs for an encore? 😜 What a night!",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 1165665,
+              "filename": "01-image.jpg",
+              "height": 4095,
+              "mime_type": "image/jpeg",
+              "sha256": "1056ca203f26a9d968646f7b38c02c94915856a1fca7ebc45ab670adac354983",
+              "type": "image",
+              "width": 3675
+            },
+            {
+              "bytes": 65580,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "6fba3358ab191f062a90908dbd7c8b610350ad36c4b3f90568edd9679ae1fce4",
+              "type": "thumbnail",
+              "width": 574
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 87947,
+              "filename": "02-image.jpg",
+              "height": 950,
+              "mime_type": "image/jpeg",
+              "sha256": "a942013beb6cc4fb573f7b2cf1d17e0434f06b84d5547fa3c2d57b9e90216d9d",
+              "type": "image",
+              "width": 853
+            },
+            {
+              "bytes": 45848,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "4c2ef88517c2c54a84a7e68335fdd58e91e98274ca8104d7c21ba313ad43b24b",
+              "type": "thumbnail",
+              "width": 575
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 72631,
+              "filename": "03-image.jpg",
+              "height": 778,
+              "mime_type": "image/jpeg",
+              "sha256": "474722575695a7fd52d27ddd21e3d9cc2af1e63a9dcc6100bcc1f908379128a8",
+              "type": "image",
+              "width": 698
+            },
+            {
+              "bytes": 55590,
+              "filename": "03-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "8731faf4045962581c31963605135b4917fec5f8dc15f60e2c575440a0e72c85",
+              "type": "thumbnail",
+              "width": 574
+            }
+          ],
+          "index": 3,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 57911,
+              "filename": "04-image.jpg",
+              "height": 951,
+              "mime_type": "image/jpeg",
+              "sha256": "bb70b3075138e29bfb274437762f5c0fe6ff2177447044e7316aaed10801800d",
+              "type": "image",
+              "width": 854
+            },
+            {
+              "bytes": 28846,
+              "filename": "04-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "c4a30a203ff70357522b679b3d3c91d46ec2018703560158301681405eefcaa5",
+              "type": "thumbnail",
+              "width": 575
+            }
+          ],
+          "index": 4,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 922159,
+              "filename": "05-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "203cb39a90bfe5a591573c4bff148d2f9ecc563e788226bc521aa86651b80572",
+              "type": "image",
+              "width": 3675
+            },
+            {
+              "bytes": 57756,
+              "filename": "05-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "917094664925a06d9110f18bc0b03cb6765310f387a363552d73d9c0eeb3965e",
+              "type": "thumbnail",
+              "width": 574
+            }
+          ],
+          "index": 5,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1521645,
+              "filename": "06-image.jpg",
+              "height": 4095,
+              "mime_type": "image/jpeg",
+              "sha256": "12f25b9a5ffd7588889aecf4694b2fe3d93a750cd620a7f52eae590e3582e9e9",
+              "type": "image",
+              "width": 3675
+            },
+            {
+              "bytes": 104332,
+              "filename": "06-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "0a4a6ea75a79f097fd9a432b14cfbab987e0bdd5c7e67e80427a4e9a09268c4c",
+              "type": "thumbnail",
+              "width": 574
+            }
+          ],
+          "index": 6,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 78495,
+              "filename": "07-image.jpg",
+              "height": 854,
+              "mime_type": "image/jpeg",
+              "sha256": "443cb7520745c44a68a4dc809f6b670a52e0cc07c87839f3138e5999f4c7cf08",
+              "type": "image",
+              "width": 766
+            },
+            {
+              "bytes": 46502,
+              "filename": "07-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "f540c471579efde82026151083215cb7ffe9e721987e4c49ce1fff598bf6d2fc",
+              "type": "thumbnail",
+              "width": 574
+            }
+          ],
+          "index": 7,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "dc09c9c0c611905a800eca2d7653a8a35dc9078e",
+      "music": null,
+      "path": "posts/2026/12/21/20261221T132553+0800_4056820855333809567",
+      "pk": "4056820855333809567",
+      "published_at_taipei": "2026-12-21T13:25:53+08:00",
+      "published_at_utc": "2026-12-21T05:25:53Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "dc09c9c0c611905a800eca2d7653a8a35dc9078e"
+    },
+    "4056902326477031279": {
+      "caption": "杰倫請客，冬天炫冰！\n.\n今天上海首輪盛典，\n除了五月天大電影，\n還有重量級加「冰」。\n.\n電影、音樂、MOALA冰淇淋，\n人生三大享受，一次滿足，\n這個跨年套餐有點豪華！\n.\nM A Y D A Y ♛  L A N D\n五月天 5525 大電影：昨日重現\n12月31日 跨年戲院見🍿🥤🎬\n.\n#周杰倫 #MOALA #五月天5525大電影",
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "audio_codec": "aac",
+              "bytes": 31396812,
+              "duration_ms": 29047,
+              "filename": "01-video.mp4",
+              "height": 1920,
+              "mime_type": "video/mp4",
+              "sha256": "540000c3afc75482d953313d5ed5a8503f030dd5c2660e4dafceffabd2193f50",
+              "type": "video",
+              "video_codec": "h264",
+              "width": 1080
+            },
+            {
+              "bytes": 30876,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "b2907a04fe63e9d2a88692ce60527ade8214417371706f5f0ef5f2c9b974d356",
+              "type": "thumbnail",
+              "width": 360
+            }
+          ],
+          "index": 1,
+          "kind": "video"
+        }
+      ],
+      "media_commit": "dc09c9c0c611905a800eca2d7653a8a35dc9078e",
+      "music": null,
+      "path": "posts/2026/12/21/20261221T160823+0800_4056902326477031279",
+      "pk": "4056902326477031279",
+      "published_at_taipei": "2026-12-21T16:08:23+08:00",
+      "published_at_utc": "2026-12-21T08:08:23Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "dc09c9c0c611905a800eca2d7653a8a35dc9078e"
+    },
     "4057038899133214016": {
       "caption": null,
       "has_audio": true,
