@@ -8411,6 +8411,18 @@
       "published_at_taipei": "2026-12-23T14:35:36+08:00",
       "search_text_simplified": "4058305502102085153",
       "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4059232618901660869",
+      "published_at_taipei": "2026-12-24T21:17:37+08:00",
+      "search_text_simplified": "4059232618901660869",
+      "year_month": "2026-12"
     }
   ],
   "schema_version": 1
