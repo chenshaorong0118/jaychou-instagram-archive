@@ -5269,6 +5269,74 @@
       "text": null,
       "thumbnail_commit": "9a291affb746a6233a304e12fb9b3aa0d7fd5161"
     },
+    "4060440338266367413": {
+      "caption": "昨天我們的「我美嗎」女士  看到聖誕老公公出現  馬上二話不說衝過去擁抱  然後開心的牽著聖誕老公公走過來  把剛剛阿姨叔叔送給「我美嗎」女士自己的聖誕禮物  又通通送給聖誕老公公了🎅😜",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 127338,
+              "filename": "01-image.jpg",
+              "height": 1649,
+              "mime_type": "image/jpeg",
+              "sha256": "bcd8b1816d912c30aadf799895b78a3d8432bed77e0e28d9802d8c1d0d4f1dd6",
+              "type": "image",
+              "width": 1237
+            },
+            {
+              "bytes": 28170,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "edabb9e5a3f008a6bafca97cbe7c10d8fd226a31d9973a13d5f9f26a8df9de23",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 156160,
+              "filename": "02-image.jpg",
+              "height": 1694,
+              "mime_type": "image/jpeg",
+              "sha256": "ab1b05fba95c17c4f2ad9568ac21be9c1e2b2310945b1cdc55c2b70f6e4feca3",
+              "type": "image",
+              "width": 1271
+            },
+            {
+              "bytes": 33426,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "db943e2dfc36f099fed97f4cef56ad131527831234f30ed85ec27a5f51d20bd1",
+              "type": "thumbnail",
+              "width": 480
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "be98407d1a6d104f3ab6d2a8bcedc84a3db510f7",
+      "music": null,
+      "path": "posts/2026/12/26/20261226T131709+0800_4060440338266367413",
+      "pk": "4060440338266367413",
+      "published_at_taipei": "2026-12-26T13:17:09+08:00",
+      "published_at_utc": "2026-12-26T05:17:09Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "be98407d1a6d104f3ab6d2a8bcedc84a3db510f7"
+    },
     "4060442048159890835": {
       "caption": null,
       "has_audio": true,
@@ -5785,6 +5853,74 @@
       "shared_post": null,
       "text": null,
       "thumbnail_commit": "93fcaee9cdcc72d95f0200385a47fa3619d36fb0"
+    },
+    "4061220765357519328": {
+      "caption": "After watching the Basquiat documentary recently, I found myself appreciating this piece in my collection even more. I went back for another close look, especially at the figures in the painting. The details, the depth, the sheer richness of it all… I honestly think this deserves a spot in the top three of Basquiat’s entire body of work.\n\nOne of the best things about collecting art is looking back years later and still feeling happy with a decision you made back then. Haha!\n\nLooks like I have a pretty good eye for art too, not just music. 😝\n\nWith the New Year just around the corner, I’m looking forward to more exciting discoveries and new additions to the collection next year! \n#basquiat 👑",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 1519652,
+              "filename": "01-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "d04b8e4936f626ddbf99fe9b5049c0ddecc20ca2f04e7e876ea1af1a530b3107",
+              "type": "image",
+              "width": 3474
+            },
+            {
+              "bytes": 67136,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "a489f8908c75ab1987d4d38101daa6bd8ef7c7775f04edcd0edac9eb86e57141",
+              "type": "thumbnail",
+              "width": 543
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        },
+        {
+          "assets": [
+            {
+              "bytes": 1594232,
+              "filename": "02-image.jpg",
+              "height": 4096,
+              "mime_type": "image/jpeg",
+              "sha256": "8f0de8261380a257fe63303227b77da968c05927c86672434a801467fe3e1015",
+              "type": "image",
+              "width": 3474
+            },
+            {
+              "bytes": 68740,
+              "filename": "02-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "4eed8317b88132da60dc148786e662f7a5a8f3db73cdca3123d67e98c8ac2226",
+              "type": "thumbnail",
+              "width": 543
+            }
+          ],
+          "index": 2,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "be98407d1a6d104f3ab6d2a8bcedc84a3db510f7",
+      "music": null,
+      "path": "posts/2026/12/27/20261227T150743+0800_4061220765357519328",
+      "pk": "4061220765357519328",
+      "published_at_taipei": "2026-12-27T15:07:43+08:00",
+      "published_at_utc": "2026-12-27T07:07:43Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "be98407d1a6d104f3ab6d2a8bcedc84a3db510f7"
     },
     "4061226749274121722": {
       "caption": null,
