@@ -6603,6 +6603,50 @@
       "text": null,
       "thumbnail_commit": "aceec878c413d5db744044bab26324cbf73a2f1a"
     },
+    "4061624925181373915": {
+      "caption": "Basquiat once joked, “I’ll be mad if in 20 years Keith Haring is $500,000 and I’m only $100,000.”\n\nWell, more than 20 years have passed, and I still keep their works side by side in my collection. Making sure their friendship lasts forever. \n#keithharing",
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "post",
+      "media": [
+        {
+          "assets": [
+            {
+              "bytes": 169962,
+              "filename": "01-image.jpg",
+              "height": 1760,
+              "mime_type": "image/jpeg",
+              "sha256": "4f3c6c711f42c7002326e75bacec21306719d5c8e1992fc9e221801baab56593",
+              "type": "image",
+              "width": 1328
+            },
+            {
+              "bytes": 40632,
+              "filename": "01-thumbnail.webp",
+              "height": 640,
+              "mime_type": "image/webp",
+              "sha256": "3daabf60658d854d783f9a9b584ff39be81deccab2aed9af73581731aeea32c2",
+              "type": "thumbnail",
+              "width": 483
+            }
+          ],
+          "index": 1,
+          "kind": "image"
+        }
+      ],
+      "media_commit": "57bd7259410334d815f9cd1ea2faa7859b146eb7",
+      "music": null,
+      "path": "posts/2026/12/28/20261228T043137+0800_4061624925181373915",
+      "pk": "4061624925181373915",
+      "published_at_taipei": "2026-12-28T04:31:37+08:00",
+      "published_at_utc": "2026-12-27T20:31:37Z",
+      "repository": "chenshaorong0118/jaychou-instagram-archive-media-0001",
+      "schema_version": 2,
+      "shared_post": null,
+      "text": null,
+      "thumbnail_commit": "57bd7259410334d815f9cd1ea2faa7859b146eb7"
+    },
     "4062274511906437123": {
       "caption": null,
       "has_audio": false,
