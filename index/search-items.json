@@ -8987,6 +8987,30 @@
       "published_at_taipei": "2026-12-30T22:56:06+08:00",
       "search_text_simplified": "4063630841497929515",
       "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4064380869228132213",
+      "published_at_taipei": "2026-12-31T23:46:17+08:00",
+      "search_text_simplified": "4064380869228132213",
+      "year_month": "2026-12"
+    },
+    {
+      "caption": null,
+      "has_audio": false,
+      "has_image": true,
+      "has_video": false,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4064380999872479658",
+      "published_at_taipei": "2026-12-31T23:46:32+08:00",
+      "search_text_simplified": "4064380999872479658",
+      "year_month": "2026-12"
     }
   ],
   "schema_version": 1
