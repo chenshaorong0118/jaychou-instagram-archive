@@ -9035,6 +9035,18 @@
       "published_at_taipei": "2027-01-01T23:27:35+08:00",
       "search_text_simplified": "4065096233026132097",
       "year_month": "2027-01"
+    },
+    {
+      "caption": null,
+      "has_audio": true,
+      "has_image": false,
+      "has_video": true,
+      "item_type": "story",
+      "media_count": 1,
+      "pk": "4065608459003879076",
+      "published_at_taipei": "2027-01-02T16:25:17+08:00",
+      "search_text_simplified": "4065608459003879076",
+      "year_month": "2027-01"
     }
   ],
   "schema_version": 1
